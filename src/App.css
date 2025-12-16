@@ -1,0 +1,367 @@
+.header .menu{
+  text-align: end;
+}
+.header .menu a{
+  text-decoration: none;
+  color: black;
+  margin-inline: 20px;
+  font-size: 20px;
+  transition: all 1s linear;
+  padding: 5px;
+}
+.header .menu a:hover{
+ background-color: lightgreen;
+} 
+.menu2{
+  height: 40rem;
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  border-radius: 20px;
+  padding: 20px;
+}
+.menu2 a{
+  text-decoration: none;
+  color: black;
+  margin: 10px 0;
+  font-size: 20px;
+}
+.megasale-on-fruit{
+  /* width: 100%; */
+  height: 40rem;
+  background: url('./assets/Tropicalfruits_63.jpg');
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  border-radius: 20px;
+  position: relative;
+  
+}
+.megasale-on-fruit img{
+  position: absolute;
+  top: -10%;
+  left: 30%;
+}
+.megasale-on-fruit .details{
+  position: absolute;
+  top: 15%;
+  right: 10%;
+}
+.megasale-on-fruit .details p{
+  margin: 20px 0;
+  font-size: 20px;
+}
+ .details button{
+  background-color: #ff4e2d;
+  border-radius: 20px;
+  border: 0;
+  padding: 8px 20px;
+  margin: 10px;
+  color: white;
+  font-size: 20px;
+  transition: all 1s linear;
+}
+ .details button:hover{
+	background-color: black;
+}
+.sale-on-fruit{
+  /* width: 100%; */
+  height: 40rem;
+  background: url('./assets/Tropicalfruits_64.jpg');
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  border-radius: 20px;
+  position: relative;
+}
+.sale-on-fruit .details{
+	position: absolute;
+	bottom: 8%;
+	right: 10%;
+}
+.sale-on-fruit .details p{
+	margin: 10px 0;
+	font-size: 20px;
+	color: #007d56;
+}
+.sale-on-fruit .details h1{
+	color: #007d56;
+}
+.offer{
+	width: 100%;
+	background-color: #007d56;
+	margin: 2% 0;
+	border-radius: 20px;
+	color: white;
+	padding: 20px;
+}
+.offer i{
+	font-size: 30px;
+}
+.product, .featured-product{
+	margin: 5% 0;
+}
+.swiper {
+	width: 100%;
+	height: 100%;
+	overflow: hidden;
+	position: relative;
+  }
+  
+  .swiper-slide {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+  }
+  
+  .swiper-slide img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+  }
+  
+  .swiper-button-next,
+  .swiper-button-prev {
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+	color: #000;
+	font-size: 20px;
+	z-index: 10;
+  }
+  
+  .swiper-button-next {
+	right: 10px;
+  }
+  
+  .swiper-button-prev {
+	left: 10px;
+  }
+  
+  .swiper-button-next:hover,
+  .swiper-button-prev:hover {
+	color: #007bff;
+	transition: color 0.3s ease;
+  }
+  .discount{
+    /* overflow: hidden; */
+    position: relative;
+  }
+  .discount .disc1{
+	width: 100%;
+	height: 35rem;
+	background: url("./assets/discountimg1.jpg");
+	background-repeat: no-repeat;
+	background-size: 100% 100%;
+	border-radius: 20px;
+  position: relative;
+  overflow: hidden;
+
+  }
+  .discount .disc1 .details{
+      position: absolute;
+      bottom: 8%;
+      left: 5%;
+      width: 50%;
+    } 
+    .discount img{
+      position: absolute;
+      left: 20%;
+      top: -25%;
+     z-index: 2;
+    }
+  .discount .disc2{
+	width: 100%;
+	height: 35rem;
+	background: url("./assets/discountimg2.jpg");
+	background-repeat: no-repeat;
+	background-size: 100% 100%;
+	border-radius: 20px;
+  position: relative;
+color: white;
+overflow: hidden;
+
+  }
+  .discount .disc2 .details{
+    position: absolute;
+    bottom: 8%;
+    left: 5%;
+  }
+  .super-deal{
+
+    overflow: hidden;
+  }
+  .best-deal{
+    text-align: center;
+  }
+  .best-deal .super-deal{
+    width: 100%;
+    height: 35rem;
+    /* height: 40vh; */
+    background: url("./assets/super_deal_background.jpg");
+    background-repeat: no-repeat;
+    color: white;
+    background-size: cover;
+    border-radius: 20px;
+    position: relative;
+  }
+  .best-deal .super-deal .details{
+    position: absolute;
+    bottom: 8%;
+    left: 5%;
+  }
+  .best-deal .super-deal img{
+    width: 10rem;
+    position: absolute;
+    top: 8%;
+    left: 5%;
+  }
+  .card{
+    text-align: left;
+    height: 35rem;
+  }
+  .card i{
+    margin-inline: 3px;
+    color: #22c157a1;
+  }
+  .sale{
+    width: 100%;
+    height: 40vh;
+    background: url("./assets/sale.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    position: relative;
+    border-radius: 20px;
+  }
+  .sale .details{
+    position: absolute;
+    bottom: 8%;
+    right: 5%;
+    color: white;
+  }
+  .sale  img{
+    width: 20%;
+    position: absolute;
+    top: 10%;
+    right: 10%;
+    transform: rotate(45deg);
+  }
+  .organic-juice{
+    width: 100%;
+    height: 40vh;
+    background: url("./assets/organic_juice.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    position: relative;
+    border-radius: 20px;
+  }
+  .organic-juice .details{
+    position: absolute;
+    bottom: 8%;
+    left: 5%;
+  }
+  .organic-juice img{
+    width: 20%;
+    position: absolute;
+    top: -35%;
+    left: 30%;
+    transform: rotate(-45deg);
+  }
+  .client{
+    /* margin: 30% 0; */
+  }
+  .client .client-detail{
+    /* width: 40%; */
+    background-color: white;
+    position: relative;
+    text-align: center;
+    border-radius: 20px;
+    padding: 20px;
+  }
+  .client .client-detail .client-profile{
+    position: absolute;
+    width: 20%;
+    top: -8%;
+    left: 40%;
+  }
+  .client .client-detail .client-profile img{
+    width: 100%;
+    height: 100%;
+  }
+  .client .client-detail .comment{
+    margin: 20% 0 5% 0;
+  }
+  .client .swiper {
+    width: 100%;
+    height: 100%;
+    padding: 40px;
+  }
+  
+  .client .swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #fff;
+  
+    /* Center slide text vertically */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .client .swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  /* footer start */
+  .footer{
+    width: 100%;
+    /* height: 50vh; */
+    padding: 30px;
+    color: white;
+    text-align: center;
+    background-color: #007d56;
+  }
+  .footer .news button{
+    background-color: #ff4e2d;
+    color: white;
+  }
+  .footer .news {
+    width: 30%;
+    margin: 0 auto;
+  }
+  .footer .news input{
+    background-color:#22c157a1;
+    border: 0;
+    color: white;
+    padding-left: 5px;
+  }
+  .footer .news input::placeholder{
+    color: white;
+    font-size: 20px;;
+  }
+  .footer .brands i{
+    background-color: #ff4e2d;
+    color: white;
+    margin-inline: 10px;
+    border-radius: 10px;
+    padding: 15px;
+    font-size: 20px;
+    transition: all 1s linear;
+  }
+  .footer .brands i:hover{
+    background-color: black;;
+  }
+  .footer a{
+    color: white;
+    text-decoration: none;
+    transition: all 1s linear;
+    font-size: 18px;
+  }
+  .footer .category{
+    display: flex;
+    flex-direction: column;
+  }
+  .footer a:hover{
+    color: #ff4e2d;
+  }
